@@ -140,4 +140,6 @@ cd MERN_STACK_RESTAURANT_RESERVATION-main
 cd backend
 npm install
    Create a .env file inside the backend folder:
+   PORT=4000
+MONGO_URI=your_mongodb_connection_string
 jyoti kushwha
