@@ -64,6 +64,9 @@ Seller
 - Add new property listings.
 - Edit existing listings.
 - Manage property information and images.
+Admin
+- Access the admin dashboard.
+- View and manage users.
 
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
