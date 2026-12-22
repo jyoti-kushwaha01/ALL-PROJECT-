@@ -74,8 +74,9 @@ Notes
 - Keep API keys, database credentials, and other secrets in environment variables.
 - Do not commit .env files or private credentials to GitHub.
 - Configure the frontend and backend API URLs for your own local or deployed environment.
+Project: Real Estate Platform
 
-2. `restaurant-reservation/` — MERN restaurant reservation project
+2. 
 
 
 jyoti kushwha
