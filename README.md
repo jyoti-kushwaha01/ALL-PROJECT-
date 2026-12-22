@@ -28,6 +28,7 @@ Tech Stack
 - Database: MongoDB with Mongoose
 - Image storage: Cloudinary
 - Email: Brevo email service
+Project Structure
 
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
