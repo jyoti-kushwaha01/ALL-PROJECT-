@@ -153,4 +153,7 @@ Start the backend:
 3.Customer Shopping Behavior & Sales Performance Dashboard
 An end-to-end retail data analytics project that studies customer shopping behavior and sales performance across 50 US states, 4 product categories, and 25 products. The project uses Python for data cleaning and feature engineering, Oracle SQL for relational analysis, and Power BI for interactive reporting.
 Project Overview
+The project analyzes 3,900 retail transactions with reported total revenue of $233,081. It explores product and regional performance, discount usage, customer demographics, shipping preferences, and subscription behavior.
+
+
 jyoti kushwha
