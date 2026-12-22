@@ -97,4 +97,14 @@ Frontend
 - React Hot Toast
 - React Icons
 - CSS
+Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- dotenv
+- CORS
+- cookie-parser
+- Validator
+
 jyoti kushwha
