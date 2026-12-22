@@ -76,7 +76,8 @@ Notes
 - Configure the frontend and backend API URLs for your own local or deployed environment.
 Project: Real Estate Platform
 
-2. 
+2. MERN Stack Restaurant Reservation
+A restaurant website built with the MERN stack. Visitors can explore the restaurant, view popular dishes, and submit a table reservation request through an online form.
 
 
 jyoti kushwha
