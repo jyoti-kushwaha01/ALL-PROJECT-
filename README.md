@@ -158,5 +158,6 @@ The project analyzes 3,900 retail transactions with reported total revenue of $2
 Business question: How can a retail business use customer shopping data to identify top-performing products and regions, improve discount decisions, and encourage repeat customers to subscribe?
 
 Tools & Technologies
+Python: pandas, Jupyter Notebook
 
 jyoti kushwha
