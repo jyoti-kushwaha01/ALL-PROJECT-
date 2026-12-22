@@ -54,6 +54,12 @@ RealState-Platform/
         │   └── shared/
         ├── App.jsx
         └── index.css
+        Main Modules
+Buyer / General User
+- Browse available properties.
+- View detailed property information.
+- Contact sellers and use chat functionality.
+- Manage profile and account access.
 
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
