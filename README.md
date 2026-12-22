@@ -142,4 +142,9 @@ npm install
    Create a .env file inside the backend folder:
    PORT=4000
 MONGO_URI=your_mongodb_connection_string
+Important Notes
+- Start MongoDB connectivity by providing a valid MONGO_URI in the backend .env file.
+- The frontend currently uses a local backend URL (http://localhost:4000). Update it if the backend is deployed elsewhere.
+- The reservation model expects an 11-character phone number.
+- Never commit database credentials or other secrets to a public repository.
 jyoti kushwha
