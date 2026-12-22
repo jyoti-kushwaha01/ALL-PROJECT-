@@ -185,3 +185,4 @@ Project Workflow
 The Jupyter Notebook performs data preparation and feature engineering:
 Handles 37 missing review_rating values using the median rating of the corresponding product category.
 Standardizes column names to snake_case.
+Checks duplicate rows and negative purchase amounts.
