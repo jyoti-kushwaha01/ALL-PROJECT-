@@ -11,4 +11,6 @@ Each project is kept in its own folder. Open the individual project README (if p
 hlo
 4 project
 1. `shopnest-ecommerce/` — ShopNest MERN e-commerce project
+2. `restaurant-reservation/` — MERN restaurant reservation project
+
 jyoti kushwha
