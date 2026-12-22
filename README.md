@@ -107,4 +107,30 @@ Backend
 - cookie-parser
 - Validator
 Project Structure
+MERN_STACK_RESTAURANT_RESERVATION/
+├── backend/
+│   ├── controller/
+│   │   └── reservation.js
+│   ├── database/
+│   │   └── dbConnection.js
+│   ├── middlewares/
+│   │   └── error.js
+│   ├── models/
+│   │   └── reservation.js
+│   ├── routes/
+│   │   └── reservationRoute.js
+│   ├── app.js
+│   ├── server.js
+│   └── package.json
+└── frontend/
+    ├── public/
+    ├── src/
+    │   ├── components/
+    │   ├── Pages/
+    │   ├── App.jsx
+    │   ├── App.css
+    │   └── main.jsx
+    ├── index.html
+    └── package.json
+    
 jyoti kushwha
