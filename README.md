@@ -67,6 +67,10 @@ Seller
 Admin
 - Access the admin dashboard.
 - View and manage users.
+Setup
+The uploaded project archive contains the application source files but does not include package.json files or environment configuration. Add the required project configuration files before installing dependencies and running the application.
+
+You will also need to configure the environment variables and service credentials used by the backend, including MongoDB and the relevant Cloudinary and email-service settings.
 
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
