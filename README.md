@@ -132,5 +132,7 @@ MERN_STACK_RESTAURANT_RESERVATION/
     │   └── main.jsx
     ├── index.html
     └── package.json
+Getting Started
+1. Clone the repository
     
 jyoti kushwha
