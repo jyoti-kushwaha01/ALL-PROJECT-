@@ -136,5 +136,6 @@ Getting Started
 1. Clone the repository
  git clone <your-repository-url>
 cd MERN_STACK_RESTAURANT_RESERVATION-main
+2. Configure the backend
    
 jyoti kushwha
