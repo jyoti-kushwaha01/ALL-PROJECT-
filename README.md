@@ -29,6 +29,31 @@ Tech Stack
 - Image storage: Cloudinary
 - Email: Brevo email service
 Project Structure
+RealState-Platform/
+├── backend/
+│   ├── controllers/
+│   │   ├── auth.controller.js
+│   │   ├── contact.controller.js
+│   │   └── property.controller.js
+│   ├── models/
+│   │   └── property.model.js
+│   ├── routes/
+│   │   └── chat.routes.js
+│   ├── utils/
+│   │   └── sendEmail.js
+│   └── testing.data.txt
+└── frontend/
+    ├── public/
+    └── src/
+        ├── assets/
+        ├── components/
+        ├── pages/
+        │   ├── admin/
+        │   ├── auth/
+        │   ├── seller/
+        │   └── shared/
+        ├── App.jsx
+        └── index.css
 
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
