@@ -160,4 +160,6 @@ Business question: How can a retail business use customer shopping data to ident
 Tools & Technologies
 Python: pandas, Jupyter Notebook
 Data modeling: Star Schema
+BI & visualization: Microsoft Power BI
+
 jyoti kushwha
