@@ -151,4 +151,5 @@ Start the backend:
 - The reservation model expects an 11-character phone number.
 - Never commit database credentials or other secrets to a public repository.
 3.Customer Shopping Behavior & Sales Performance Dashboard
+An end-to-end retail data analytics project that studies customer shopping behavior and sales performance across 50 US states, 4 product categories, and 25 products. The project uses Python for data cleaning and feature engineering, Oracle SQL for relational analysis, and Power BI for interactive reporting.
 jyoti kushwha
