@@ -22,6 +22,9 @@ Features
 - Contact form – send enquiries to the platform.
 - Admin dashboard – access administrative pages and user management.
 - User profile – shared profile section for platform users.
+Tech Stack
+
 2. `restaurant-reservation/` — MERN restaurant reservation project
+
 
 jyoti kushwha
