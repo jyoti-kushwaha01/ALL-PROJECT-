@@ -1,11 +1,10 @@
 # All Projects
 
 This repository contains four separate projects:
-
-1. `shopnest-ecommerce/` — ShopNest MERN e-commerce project
+1. `real-estate-platform/` — Real Estate Platform
 2. `restaurant-reservation/` — MERN restaurant reservation project
 3. `customer-trends-analysis/` — Customer trends analysis using SQL, Python and Power BI
-4. `real-estate-platform/` — Real Estate Platform
+4. `shopnest-ecommerce/` — ShopNest MERN e-commerce project
 
 Each project is kept in its own folder. Open the individual project README (if present) for setup and run instructions.
 hlo
@@ -71,6 +70,10 @@ Setup
 The uploaded project archive contains the application source files but does not include package.json files or environment configuration. Add the required project configuration files before installing dependencies and running the application.
 
 You will also need to configure the environment variables and service credentials used by the backend, including MongoDB and the relevant Cloudinary and email-service settings.
+Notes
+- Keep API keys, database credentials, and other secrets in environment variables.
+- Do not commit .env files or private credentials to GitHub.
+- Configure the frontend and backend API URLs for your own local or deployed environment.
 
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
