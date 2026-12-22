@@ -182,3 +182,4 @@ customer-trends-data-analysis-SQL-Python-PowerBI/
 
 Project Workflow
 1. Data Cleaning & Analysis with Python
+The Jupyter Notebook performs data preparation and feature engineering:
