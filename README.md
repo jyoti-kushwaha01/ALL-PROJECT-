@@ -189,4 +189,7 @@ Checks duplicate rows and negative purchase amounts.
 Removes the redundant promo_code_used column.
 - Removes the redundant promo_code_used column.
 - Creates age groups and a numeric purchase-frequency feature.
+
+
 2. Database Modeling & SQL Analysis
+The SQL scripts create and populate an Oracle Star Schema consisting of:
