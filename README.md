@@ -163,5 +163,23 @@ Data modeling: Star Schema
 BI & visualization: Microsoft Power BI
 SQL concepts: Joins, GROUP BY, CTEs, views, ranking functions, and window functions
 Repository Structure
+customer-trends-data-analysis-SQL-Python-PowerBI/
+├── data/
+│   └── customer_shopping_behavior.csv
+├── python/
+│   └── Customer_Shopping_Behavior_Analysis.ipynb
+├── sql/
+│   ├── 01_oracle_ddl_schema.sql
+│   ├── 02_oracle_load_data.sql
+│   ├── 03_oracle_analysis_queries.sql
+│   ├── 04_oracle_views.sql
+│   └── customer_behavior_sql_queries.sql
+├── powerbi/
+│   └── customer_behavior_dashboard.pbix
+├── outputs/
+│   └── data_quality_report.md
+└── README.md
+
+
 
 jyoti kushwha
