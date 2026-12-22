@@ -162,4 +162,6 @@ Python: pandas, Jupyter Notebook
 Data modeling: Star Schema
 BI & visualization: Microsoft Power BI
 SQL concepts: Joins, GROUP BY, CTEs, views, ranking functions, and window functions
+Repository Structure
+
 jyoti kushwha
