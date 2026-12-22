@@ -79,5 +79,14 @@ Project: Real Estate Platform
 2. MERN Stack Restaurant Reservation
 A restaurant website built with the MERN stack. Visitors can explore the restaurant, view popular dishes, and submit a table reservation request through an online form.
 
+Features
+- Restaurant landing page with navigation and hero section.
+- About, menu, restaurant qualities, team, and footer sections.
+- Popular dishes displayed from local JSON data.
+- Reservation form that collects first name, last name, email, phone number, date, and time.
+- Backend API to validate and save reservation requests.
+- MongoDB database integration using Mongoose.
+- Reservation success page and not-found page.
+- Toast notifications for reservation feedback.
 
 jyoti kushwha
