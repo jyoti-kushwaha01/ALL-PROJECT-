@@ -88,5 +88,13 @@ Features
 - MongoDB database integration using Mongoose.
 - Reservation success page and not-found page.
 - Toast notifications for reservation feedback.
-
+Tech Stack
+Frontend
+- React 18
+- Vite
+- React Router DOM
+- Axios
+- React Hot Toast
+- React Icons
+- CSS
 jyoti kushwha
