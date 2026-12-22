@@ -137,5 +137,7 @@ Getting Started
  git clone <your-repository-url>
 cd MERN_STACK_RESTAURANT_RESERVATION-main
 2. Configure the backend
-   
+cd backend
+npm install
+   Create a .env file inside the backend folder:
 jyoti kushwha
