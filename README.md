@@ -181,3 +181,4 @@ customer-trends-data-analysis-SQL-Python-PowerBI/
 └── README.md
 
 Project Workflow
+1. Data Cleaning & Analysis with Python
