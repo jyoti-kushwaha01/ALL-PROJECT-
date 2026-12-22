@@ -12,7 +12,16 @@ hlo
 4 project
 1. Real Estate Platform
 A full-stack real estate web application where users can explore properties, connect with sellers, and manage property listings. The platform includes separate experiences for buyers, sellers, and administrators.
-
+Features
+- User authentication – registration, login, and password-reset flow.
+- Property browsing – view property listings and property details.
+- Property search and filters – filter listings by city, area, pincode, property type, BHK, furnishing, amenities, and price range.
+- Seller dashboard – add and edit property listings.
+- Property images – upload and manage property photos using Cloudinary.
+- Buyer–seller communication – start chats between buyers and sellers.
+- Contact form – send enquiries to the platform.
+- Admin dashboard – access administrative pages and user management.
+- User profile – shared profile section for platform users.
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
 jyoti kushwha
