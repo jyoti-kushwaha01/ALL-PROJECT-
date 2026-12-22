@@ -23,6 +23,11 @@ Features
 - Admin dashboard – access administrative pages and user management.
 - User profile – shared profile section for platform users.
 Tech Stack
+- Frontend: React (JSX), CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB with Mongoose
+- Image storage: Cloudinary
+- Email: Brevo email service
 
 2. `restaurant-reservation/` — MERN restaurant reservation project
 
