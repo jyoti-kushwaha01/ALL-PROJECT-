@@ -150,5 +150,5 @@ Start the backend:
 - The frontend currently uses a local backend URL (http://localhost:4000). Update it if the backend is deployed elsewhere.
 - The reservation model expects an 11-character phone number.
 - Never commit database credentials or other secrets to a public repository.
-3.
+3.Customer Shopping Behavior & Sales Performance Dashboard
 jyoti kushwha
