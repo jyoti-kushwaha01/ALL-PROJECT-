@@ -155,5 +155,7 @@ An end-to-end retail data analytics project that studies customer shopping behav
 Project Overview
 The project analyzes 3,900 retail transactions with reported total revenue of $233,081. It explores product and regional performance, discount usage, customer demographics, shipping preferences, and subscription behavior.
 
+Business question: How can a retail business use customer shopping data to identify top-performing products and regions, improve discount decisions, and encourage repeat customers to subscribe?
+
 
 jyoti kushwha
