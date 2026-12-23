@@ -243,6 +243,10 @@ Open python/Customer_Shopping_Behavior_Analysis.ipynb in Jupyter Notebook and ru
 Connect to your Oracle database in Oracle SQL Developer, then execute the scripts in this order:
 3. Run the Oracle SQL scripts
 Connect to your Oracle database in Oracle SQL Developer, then execute the scripts in this ord
+1. sql/01_oracle_ddl_schema.sql
+2. sql/02_oracle_load_data.sql
+3. sql/03_oracle_analysis_queries.sql
+4. sql/04_oracle_views.sql
 
 
 
