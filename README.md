@@ -191,6 +191,9 @@ Removes the redundant promo_code_used column.
 - Creates age groups and a numeric purchase-frequency feature.
 
 3. Power BI Dashboard
+The Power BI report includes KPI cards, interactive slicers, and charts for exploring:
+
+
 
 2. Database Modeling & SQL Analysis
 The SQL scripts create and populate an Oracle Star Schema consisting of:
