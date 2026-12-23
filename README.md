@@ -265,6 +265,11 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 - Make payments through Razorpay integration.
 - Receive order-confirmation emails when email settings are configured.
 - Admin
+- - Access the admin dashboard.
+- Add, edit, and manage products.
+- View and manage customer orders.
+- View registered users.
+- View sales and store analytics.
   
   
   
