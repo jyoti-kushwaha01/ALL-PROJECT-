@@ -367,6 +367,7 @@ GMAIL_PASS=your_email_app_password
 FRONTEND_URL=http://localhost:3000
 NODE_ENV=development
 
+Replace the example values with your own configuration. Do not upload .env or private credentials to GitHub.
 
 
 
