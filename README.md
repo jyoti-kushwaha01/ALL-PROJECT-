@@ -253,6 +253,11 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 
 
 
+  4 ShopNest – Full-Stack MERN E-Commerce App
+   
+
+
+
 
 
 
