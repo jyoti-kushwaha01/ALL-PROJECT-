@@ -405,6 +405,7 @@ For production deployment, configure the backend environment variables, set NODE
 
 Security Notes
 Use a strong, private JWT_SECRET.
+Keep MongoDB, Cloudinary, Razorpay, and email credentials in environment variables.
 
 
 
