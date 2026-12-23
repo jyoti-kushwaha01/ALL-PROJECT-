@@ -192,6 +192,9 @@ Removes the redundant promo_code_used column.
 
 3. Power BI Dashboard
 The Power BI report includes KPI cards, interactive slicers, and charts for exploring:
+Revenue and customer/order metrics
+
+
 
 
 
