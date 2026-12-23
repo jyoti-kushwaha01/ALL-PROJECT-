@@ -348,6 +348,7 @@ cd ../frontend
 npm install
 cd ..
   3. Configure environment variables
+  Create a .env file inside the backend folder. Use backend/.env.example as the template: 
   
 
 
