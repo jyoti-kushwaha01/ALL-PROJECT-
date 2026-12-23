@@ -375,7 +375,9 @@ Replace the example values with your own configuration. Do not upload .env or pr
    This command runs backend/seed.js and adds the sample data configured by the project.
    5. Start the application
       From the root folder, run:
-  npm run dev 
+  npm run dev
+The root development script starts the backend and frontend together. The backend uses port 5000; the React development server normally uses port 3000.
+
 
 
 
