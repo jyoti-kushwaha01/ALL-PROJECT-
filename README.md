@@ -348,8 +348,24 @@ cd ../frontend
 npm install
 cd ..
   3. Configure environment variables
-  Create a .env file inside the backend folder. Use backend/.env.example as the template: 
-  
+  Create a .env file inside the backend folder. Use backend/.env.example as the template:
+
+  PORT=5000
+MONGO_URI=mongodb://127.0.0.1:27017/shopnest
+JWT_SECRET=replace_with_a_secure_secret
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+
+RAZORPAY_KEY_ID=your_razorpay_key_id
+RAZORPAY_KEY_SECRET=your_razorpay_key_secret
+
+GMAIL_USER=your_email@gmail.com
+GMAIL_PASS=your_email_app_password
+
+FRONTEND_URL=http://localhost:3000
+NODE_ENV=development
 
 
 
