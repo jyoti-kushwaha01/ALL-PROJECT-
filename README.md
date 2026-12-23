@@ -399,6 +399,9 @@ Route Prefix	Purpose
 
 Production Build
 To create the React production build:
+cd frontend
+npm run build
+
 
 
 
