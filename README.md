@@ -333,6 +333,7 @@ Getting Started
   A web browser
   Cloudinary, Razorpay, and Gmail credentials are required only for the corresponding external-service features.
   
+1. Clone the repository
   
   
   
