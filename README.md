@@ -337,6 +337,8 @@ Getting Started
 2. 
   git clone <your-repository-url>
 cd shopnest-ecom-MERN-master
+git clone <your-repository-url>
+cd shopnest-ecom-MERN-master
   
   
 
