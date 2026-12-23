@@ -240,6 +240,9 @@ cd customer-trends-data-analysis-SQL-Python-PowerBI-main
 Install the Python packages used in the project:
 pip install pandas sqlalchemy
 Open python/Customer_Shopping_Behavior_Analysis.ipynb in Jupyter Notebook and run its cells.
+Connect to your Oracle database in Oracle SQL Developer, then execute the scripts in this order:
+
+
 
 
 
