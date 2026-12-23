@@ -249,6 +249,7 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 4. sql/04_oracle_views.sql
    
 4. Open the Power BI report
+   Open powerbi/customer_behavior_dashboard.pbix in Microsoft Power BI Desktop. Configure or refresh the data connection if required by your local setup.
 
 
 
