@@ -225,6 +225,10 @@ Customer and shipping trends: Young Adults (18–31) are reported as the highest
 These findings are based on the analysis and figures documented in this project.
 
 
+Getting Started
+
+
+
 
 
 
