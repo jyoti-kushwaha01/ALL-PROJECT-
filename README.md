@@ -198,10 +198,6 @@ The SQL scripts create and populate an Oracle Star Schema consisting of:
 
 
 
-
-
-
-
 3. Power BI Dashboard
 The Power BI report includes KPI cards, interactive slicers, and charts for exploring:
 Revenue and customer/order metrics
@@ -210,6 +206,9 @@ State and regional performance
 Seasonal sales trends
 Customer age groups
 Subscription status, gender, and shipping type
+
+
+Reported KPIs
 
 
 
