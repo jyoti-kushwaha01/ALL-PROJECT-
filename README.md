@@ -388,6 +388,12 @@ Open http://localhost:3000 in your browser.
 
 Backend API Routes
 The backend groups its API endpoints under these route prefixes:
+Route Prefix	Purpose
+/api/auth	User registration, login, and authentication
+/api/products	Product operations
+/api/orders	Customer and admin order operations
+/api/payment	Razorpay order creation and payment verification
+/api/analytics	Admin analytics
 
 
 
