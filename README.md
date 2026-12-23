@@ -382,7 +382,8 @@ Backend terminal
 cd backend
 npm run dev
 Frontend terminal
-
+cd frontend
+npm start
 
 
 
