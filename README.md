@@ -410,6 +410,6 @@ Never commit .env files, API secrets, or real customer information.
 Use Razorpay test credentials while testing payments.
 
 
-
+Project Name: ShopNest – Full-Stack MERN E-Commerce App
 
 
