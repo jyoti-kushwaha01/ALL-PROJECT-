@@ -261,6 +261,7 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 - Add products to the shopping cart.
 - - Register and log in with user authentication.
 - Manage a user profile and view order history.
+- Proceed through checkout and place orders.
   
   
   
