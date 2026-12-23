@@ -381,7 +381,7 @@ You can also start each part separately:
 Backend terminal
 cd backend
 npm run dev
-
+Frontend terminal
 
 
 
