@@ -274,6 +274,8 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 - 
   JWT-based authentication.
   Role-based admin access.
+  - MongoDB database with Mongoose models.
+- Cloudinary integration for product image storage.
   
   
   
