@@ -277,6 +277,7 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
   - MongoDB database with Mongoose models.
 - Cloudinary integration for product image storage.
 - Responsive React interface.
+- Redux Toolkit for cart state management.
   
   
   
