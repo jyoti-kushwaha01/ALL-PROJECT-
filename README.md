@@ -303,6 +303,27 @@ Development	concurrently, nodemo
 
   
    Project Structure
+  shopnest-ecom-MERN/
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── utils/
+│   ├── .env.example
+│   ├── seed.js
+│   └── server.js
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── admin/
+│       ├── components/
+│       ├── context/
+│       ├── pages/
+│       └── redux/
+├── package.json
+└── README.md
 
 
 
