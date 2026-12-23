@@ -209,6 +209,8 @@ Product and category performance
 State and regional performance
 Seasonal sales trends
 Customer age groups
+Subscription status, gender, and shipping type
+
 
 
 
