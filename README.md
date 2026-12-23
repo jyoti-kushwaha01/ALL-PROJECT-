@@ -347,7 +347,7 @@ npm install
 cd ../frontend
 npm install
 cd ..
-  
+  3. Configure environment variables
   
 
 
