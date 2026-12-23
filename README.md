@@ -206,6 +206,8 @@ The SQL scripts create and populate an Oracle Star Schema consisting of:
 The Power BI report includes KPI cards, interactive slicers, and charts for exploring:
 Revenue and customer/order metrics
 Product and category performance
+State and regional performance
+
 
 
 
