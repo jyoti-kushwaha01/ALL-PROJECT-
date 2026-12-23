@@ -370,6 +370,8 @@ NODE_ENV=development
 Replace the example values with your own configuration. Do not upload .env or private credentials to GitHub.
 
 4. Seed sample data (optional)
+   To run the project's database seeding script:
+   
 
 
 
