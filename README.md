@@ -300,8 +300,9 @@ Image Storage	Cloudinary, Multer
 Payments	Razorpay
 Email	Nodemailer
 Development	concurrently, nodemo
+
   
-   
+   Project Structure
 
 
 
