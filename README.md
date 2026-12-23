@@ -373,6 +373,7 @@ Replace the example values with your own configuration. Do not upload .env or pr
    To run the project's database seeding script:
    npm run seed
    This command runs backend/seed.js and adds the sample data configured by the project.
+   5. Start the application
    
 
 
