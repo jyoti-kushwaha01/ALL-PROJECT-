@@ -209,6 +209,12 @@ Subscription status, gender, and shipping type
 
 
 Reported KPIs
+KPI	Reported Value
+Total retail revenue	$233,081
+Total transactions	3,900
+Average order value	$59.76
+Average review rating	3.75 / 5
+Discount usage rate	43.00%
 
 
 
