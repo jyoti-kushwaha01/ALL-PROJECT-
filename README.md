@@ -329,6 +329,8 @@ Getting Started
   Prerequisites
   Install the following before running the project:
   Node.js and npm
+  MongoDB (local installation or MongoDB Atlas account)
+  
 
 
 
