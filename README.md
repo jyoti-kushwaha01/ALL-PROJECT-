@@ -236,6 +236,7 @@ Requirements
 1. Get the project
    git clone <your-repository-url>
 cd customer-trends-data-analysis-SQL-Python-PowerBI-main
+2. Run the Python notebook
 
 
 
