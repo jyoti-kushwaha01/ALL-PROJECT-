@@ -334,7 +334,9 @@ Getting Started
   Cloudinary, Razorpay, and Gmail credentials are required only for the corresponding external-service features.
   
 1. Clone the repository
-  
+2. 
+  git clone <your-repository-url>
+cd shopnest-ecom-MERN-master
   
   
 
