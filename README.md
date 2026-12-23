@@ -255,6 +255,8 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 
   4 ShopNest – Full-Stack MERN E-Commerce App
   ShopNest is a full-stack e-commerce application built with React, Node.js, Express, and MongoDB. It provides a shopping experience for customers and a separate admin area for managing products, orders, and users.
+  Features
+  
   
    
 
