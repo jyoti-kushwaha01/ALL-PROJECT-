@@ -407,7 +407,7 @@ Security Notes
 Use a strong, private JWT_SECRET.
 Keep MongoDB, Cloudinary, Razorpay, and email credentials in environment variables.
 Never commit .env files, API secrets, or real customer information.
-
+Use Razorpay test credentials while testing payments.
 
 
 
