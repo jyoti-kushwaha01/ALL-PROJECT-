@@ -339,6 +339,7 @@ Getting Started
 cd shopnest-ecom-MERN-master
 git clone <your-repository-url>
 cd shopnest-ecom-MERN-master
+2. Install dependencies
   
   
 
