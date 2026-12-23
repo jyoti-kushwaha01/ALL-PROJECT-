@@ -401,6 +401,8 @@ Production Build
 To create the React production build:
 cd frontend
 npm run build
+For production deployment, configure the backend environment variables, set NODE_ENV=production, and deploy the backend and frontend according to your hosting provider's instructions. The backend contains logic to serve the frontend build when running in production mode.
+
 
 
 
