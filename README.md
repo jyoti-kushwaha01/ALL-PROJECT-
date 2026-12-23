@@ -222,6 +222,7 @@ Category performance: Clothing ($104,264) and Accessories ($74,200) together acc
 Product performance: Blouse ($10,410) and Shirt ($10,332) are identified as leading products by sales
 Discount usage: Hats and Sneakers have comparatively high discount usage in the analysis.
 Customer and shipping trends: Young Adults (18–31) are reported as the highest-revenue age group, and Express Shipping customers have a higher average spend than Standard Shipping customers.
+These findings are based on the analysis and figures documented in this project.
 
 
 
