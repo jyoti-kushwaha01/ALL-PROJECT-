@@ -217,6 +217,7 @@ Average review rating	3.75 / 5
 Discount usage rate	43.00%
 
 Key Business Insights
+Subscription opportunity: The project reports that 27% (1,053) of customers are subscribed, while 2,518 repeat buyers with more than five orders remain unsubscribed.
 
 
 
