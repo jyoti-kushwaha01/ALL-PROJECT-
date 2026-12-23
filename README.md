@@ -379,6 +379,10 @@ Replace the example values with your own configuration. Do not upload .env or pr
 The root development script starts the backend and frontend together. The backend uses port 5000; the React development server normally uses port 3000.
 You can also start each part separately:
 Backend terminal
+cd backend
+npm run dev
+
+
 
 
 
