@@ -247,7 +247,8 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 2. sql/02_oracle_load_data.sql
 3. sql/03_oracle_analysis_queries.sql
 4. sql/04_oracle_views.sql
-
+   
+4. Open the Power BI report
 
 
 
