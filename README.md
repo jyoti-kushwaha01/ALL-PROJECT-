@@ -273,6 +273,7 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 - Platform
 - 
   JWT-based authentication.
+  Role-based admin access.
   
   
   
