@@ -264,7 +264,7 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 - Proceed through checkout and place orders.
 - Make payments through Razorpay integration.
 - Receive order-confirmation emails when email settings are configured.
-- 
+- Admin
   
   
   
