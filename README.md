@@ -290,7 +290,16 @@ Image Storage	Cloudinary, Multer
 Payments	Razorpay
 Email	Nodemailer
 Development	concurrently, nodemo
-  
+
+  Layer	Technologies
+Frontend	React 18, React Router, Redux Toolkit
+Backend	Node.js, Express.js
+Database	MongoDB, Mongoose
+Authentication	JSON Web Token (JWT), bcryptjs
+Image Storage	Cloudinary, Multer
+Payments	Razorpay
+Email	Nodemailer
+Development	concurrently, nodemo
   
    
 
