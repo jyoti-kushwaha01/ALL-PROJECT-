@@ -386,6 +386,10 @@ cd frontend
 npm start
 Open http://localhost:3000 in your browser.
 
+Backend API Routes
+The backend groups its API endpoints under these route prefixes:
+
+
 
 
 
