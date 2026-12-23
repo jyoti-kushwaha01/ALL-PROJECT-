@@ -195,3 +195,4 @@ Removes the redundant promo_code_used column.
 The SQL scripts create and populate an Oracle Star Schema consisting of:
 - Fact table: FACT_SALES
 - Dimension tables: DIM_CUSTOMER, DIM_PRODUCT, and DIM_REGION
+- The analytical queries use joins, aggregations, CTEs, ranking functions such as RANK(), DENSE_RANK(), and ROW_NUMBER(), and window calculations. Additional SQL views are prepared for reporting.
