@@ -239,7 +239,7 @@ cd customer-trends-data-analysis-SQL-Python-PowerBI-main
 2. Run the Python notebook
 Install the Python packages used in the project:
 pip install pandas sqlalchemy
-
+Open python/Customer_Shopping_Behavior_Analysis.ipynb in Jupyter Notebook and run its cells.
 
 
 
