@@ -207,6 +207,8 @@ The Power BI report includes KPI cards, interactive slicers, and charts for expl
 Revenue and customer/order metrics
 Product and category performance
 State and regional performance
+Seasonal sales trends
+
 
 
 
