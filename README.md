@@ -263,6 +263,8 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
 - Manage a user profile and view order history.
 - Proceed through checkout and place orders.
 - Make payments through Razorpay integration.
+- Receive order-confirmation emails when email settings are configured.
+- 
   
   
   
