@@ -226,6 +226,11 @@ These findings are based on the analysis and figures documented in this project.
 
 
 Getting Started
+Requirements
+- Python 3.x
+- Jupyter Notebook
+- Oracle Database and Oracle SQL Developer
+- Microsoft Power BI Desktop
 
 
 
