@@ -257,6 +257,9 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
   ShopNest is a full-stack e-commerce application built with React, Node.js, Express, and MongoDB. It provides a shopping experience for customers and a separate admin area for managing products, orders, and users.
   Features
   Customer
+  - Browse the product catalogue and view product details.
+- Add products to the shopping cart.
+  
   
   
   
