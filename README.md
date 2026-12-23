@@ -326,8 +326,7 @@ Development	concurrently, nodemo
 └── README.md
 
 Getting Started
-
-  
+  Prerequisites
 
 
 
