@@ -208,6 +208,8 @@ Revenue and customer/order metrics
 Product and category performance
 State and regional performance
 Seasonal sales trends
+Customer age groups
+
 
 
 
