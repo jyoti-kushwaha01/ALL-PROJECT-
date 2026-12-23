@@ -259,6 +259,8 @@ Connect to your Oracle database in Oracle SQL Developer, then execute the script
   Customer
   - Browse the product catalogue and view product details.
 - Add products to the shopping cart.
+- - Browse the product catalogue and view product details.
+- Add products to the shopping cart.
   
   
   
