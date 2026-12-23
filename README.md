@@ -331,6 +331,8 @@ Getting Started
   Node.js and npm
   MongoDB (local installation or MongoDB Atlas account)
   A web browser
+  Cloudinary, Razorpay, and Gmail credentials are required only for the corresponding external-service features.
+  
   
   
   
