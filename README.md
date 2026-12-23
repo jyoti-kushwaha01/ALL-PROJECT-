@@ -219,6 +219,8 @@ Discount usage rate	43.00%
 Key Business Insights
 Subscription opportunity: The project reports that 27% (1,053) of customers are subscribed, while 2,518 repeat buyers with more than five orders remain unsubscribed.
 Category performance: Clothing ($104,264) and Accessories ($74,200) together account for 76.6% of reported revenue.
+Product performance: Blouse ($10,410) and Shirt ($10,332) are identified as leading products by sales
+
 
 
 
