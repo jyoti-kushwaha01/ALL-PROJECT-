@@ -216,6 +216,8 @@ Average order value	$59.76
 Average review rating	3.75 / 5
 Discount usage rate	43.00%
 
+Key Business Insights
+
 
 
 
